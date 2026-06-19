@@ -1,0 +1,300 @@
+*{
+    margin:0;
+    padding:2px;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+}
+
+header{
+    background:#111827;
+    color:white;
+    padding:20px 50px;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:24px;
+    font-weight:bold;
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+}
+
+.nav-links li{
+    margin-left:20px;
+}
+
+.nav-links a{
+    color:white;
+    text-decoration:none;
+}
+
+.menu-btn{
+    display:none;
+    background:none;
+    border:none;
+    color:white;
+    font-size:24px;
+    cursor:pointer;
+}
+
+.hero{
+    height:90vh;
+    background:linear-gradient(135deg,#4f46e5,#06b6d4);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:3rem;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:1.2rem;
+    margin-bottom:20px;
+}
+
+.hero button{
+    padding:12px 25px;
+    border:none;
+    background:white;
+    color:#4f46e5;
+    font-size:18px;
+    border-radius:30px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.hero button:hover{
+    transform:scale(1.05);
+}
+
+.features{
+    padding:60px 20px;
+    background:#fff;
+    margin-bottom:40px;
+}
+
+.features .section-content{
+    max-width:900px;
+    margin:0 auto;
+    text-align:center;
+}
+
+.features-grid{
+    display:grid;
+    gap:20px;
+    grid-template-columns:repeat(auto-fit, minmax(260px, 1fr));
+    margin-top:30px;
+}
+
+.card{
+    background:white;
+    width:100%;
+    padding:25px;
+    border-radius:10px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+    cursor:pointer;
+    transition:transform .3s ease, box-shadow .3s ease;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 25px rgba(0,0,0,.15);
+}
+
+.card h3{
+    margin-bottom:10px;
+    color:#4f46e5;
+}
+
+.hero-list{
+    list-style:disc;
+    margin:20px auto;
+    padding-left:20px;
+    max-width:520px;
+    text-align:left;
+}
+
+.hero-list li{
+    margin-bottom:10px;
+    font-size:1rem;
+}
+
+.about,
+.contact{
+    padding:60px 20px;
+    background:#fff;
+}
+
+.about{
+    margin-bottom:40px;
+}
+
+.section-content{
+    max-width:900px;
+    margin:0 auto;
+    text-align:center;
+}
+
+.section-content h2{
+    font-size:2.4rem;
+    margin-bottom:20px;
+    color:#111827;
+}
+
+.section-content p{
+    font-size:1.05rem;
+    line-height:1.8;
+    color:#374151;
+    margin-bottom:15px;
+}
+
+.contact-form{
+    display:grid;
+    gap:15px;
+    margin-top:30px;
+    text-align:left;
+}
+
+.contact-form label{
+    font-weight:700;
+    color:#111827;
+}
+
+.contact-form input,
+.contact-form textarea{
+    width:100%;
+    padding:12px 15px;
+    border:1px solid #d1d5db;
+    border-radius:10px;
+    font-size:1rem;
+    color:#111827;
+    background:#f9fafb;
+}
+
+.contact-form textarea{
+    resize:vertical;
+}
+
+.contact-form button{
+    width:fit-content;
+    padding:12px 25px;
+    border:none;
+    border-radius:30px;
+    background:#4f46e5;
+    color:white;
+    font-size:1rem;
+    cursor:pointer;
+    transition:transform .3s ease, background .3s ease;
+}
+
+.contact-form button:hover{
+    background:#4338ca;
+    transform:translateY(-2px);
+}
+
+.reviews{
+    padding:60px 20px;
+    background:#f9fafb;
+}
+
+.reviews .section-content{
+    max-width:900px;
+    margin:0 auto;
+    text-align:center;
+}
+
+.review-grid{
+    display:grid;
+    gap:20px;
+    grid-template-columns:repeat(auto-fit, minmax(260px, 1fr));
+    margin-top:30px;
+}
+
+.review-card{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+    text-align:left;
+}
+
+.review-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:15px;
+}
+
+.review-header h3{
+    font-size:1.1rem;
+    margin:0;
+    color:#111827;
+}
+
+.rating{
+    color:#f59e0b;
+    font-size:1rem;
+}
+
+.review-card p{
+    color:#4b5563;
+    line-height:1.7;
+    margin:0;
+}
+
+footer{
+    background:#111827;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+/* Mobile Responsive */
+@media(max-width:768px){
+
+    .nav-links{
+        display:none;
+        flex-direction:column;
+        position:absolute;
+        top:70px;
+        right:20px;
+        background:#111827;
+        padding:20px;
+        border-radius:10px;
+    }
+
+    .nav-links.active{
+        display:flex;
+    }
+
+    .nav-links li{
+        margin:10px 0;
+    }
+
+    .menu-btn{
+        display:block;
+    }
+
+    .hero h1{
+        font-size:2.2rem;
+    }
+}
